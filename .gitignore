@@ -1,0 +1,19 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Data files
+*.xls
+*.XPT
+
+# Model files
+*.json
+
+# Image files
+*.png
+
+# Gemini CLI temp directory
+.gemini/
